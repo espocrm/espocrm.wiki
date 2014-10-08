@@ -41,7 +41,8 @@ Since metadata is merged recursively you can easily redefine json objects and ar
 
 `custom/Espo/Custom/Resources/Metadata/entityDefs/Account.json`
 
-`{
+```json
+{
   "fields": {
     "employeeAmount": {
       "type": "int"
@@ -50,4 +51,5 @@ Since metadata is merged recursively you can easily redefine json objects and ar
       "options": ["__APPEND__", "Drug dealer", "Lawyer"]
     }
   }
-}`
+}
+```
