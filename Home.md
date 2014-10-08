@@ -1,7 +1,7 @@
 Welcome to the EspoCRM wiki.
 
 ### Developer Guide
-* Metadata
+* [Metadata](../Metadata)
 * ORM
 
 
