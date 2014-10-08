@@ -48,7 +48,7 @@ All JSON files from these directories get merged recursively into a single php a
 
 ## Extending
 
-Since metadata is merged recursively you can easily redefine json objects and arrays in _custom_ and in your _module_. Also you can append to existing arrays by using `__APPEND__` (since version 6.2) as the first element of array.
+Since metadata is merged recursively you can easily redefine json objects and arrays in _custom_ and in your _module_. Also you can append to existing arrays by using `__APPEND__` (since version 2.6.0) as the first element of array.
 
 `custom/Espo/Custom/Resources/Metadata/entityDefs/Account.json`
 
