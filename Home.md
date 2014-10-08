@@ -4,4 +4,6 @@ Welcome to the EspoCRM wiki.
 * [Metadata](https://github.com/espocrm/espocrm/wiki/Metadata)
 * [ORM](https://github.com/espocrm/espocrm/wiki/ORM)
 
+* Dynamic forms
+
 
