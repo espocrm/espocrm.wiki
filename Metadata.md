@@ -25,11 +25,13 @@ Metadata is stored in JSON files that can be located in different places:
 * application/Espo/Modules/{MODULE_NAME}/Resources/metadata/
 
 When you access data by path `clientDefs.Account.views.edit` the first lexeme `clientDefs` corresponds to dir name, the second `Account` to file name `Account.json`. All following lexemes correspond to path in the JSON.
-`{`
-`  "views": {`
-`    "edit": "Crm:Account.Views.Edit"` 
-`  }
-`}`
+```json
+{
+  "views": {
+    "edit": "Crm:Account.Views.Edit" 
+  }
+}
+```
 
 All JSON files from these directories get merged recursively into a single php array and stored in a cache file. 
 
