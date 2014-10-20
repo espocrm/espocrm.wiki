@@ -1,12 +1,12 @@
 ### 1. Use 4 Spaces for Indentation
 
-### 2. Follow Variable Naming Conventions
+### 2. Follow Naming Conventions
 * camelCase for variables and properties.
 * camelCase for method and functions.
 * UpperCamelCase for classes.
 * UPPER_CASE_UNDERSCORE for contacts.
 
-### 2. Follow File Naming Conventions
+### 3. Follow File Naming Conventions
 * UpperCamelCase for files and directories which represent PHP classes and namespaces.
 * hyphen-lower-case for JavaScript files and directories which contain JavaScript.
 * hyphen-lower-case for template files (*.tpl).
