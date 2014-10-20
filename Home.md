@@ -8,5 +8,6 @@ Welcome to the EspoCRM wiki.
 * [ORM](https://github.com/espocrm/espocrm/wiki/ORM)
 * [Dynamic forms](https://github.com/espocrm/espocrm/wiki/Dynamic-Forms)
 * [How to create custom entity](https://github.com/espocrm/espocrm/wiki/How-to-create-custom-entity)
+* [How to add Stream panel to any scope](https://github.com/espocrm/espocrm/wiki/How-to-add-Stream-panel-to-any-scope)
 
 
