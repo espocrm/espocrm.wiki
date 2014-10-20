@@ -9,7 +9,7 @@
 ### 3. Follow File Naming Conventions
 * UpperCamelCase for files and directories which represent PHP classes and namespaces.
 * hyphen-lower-case for JavaScript files, frontend directories and templates.
-* UpperCamelCase or camelCase for metadata JSON files.
+* UpperCamelCase or camelCase for JSON files of metadata.
 
 ### 4. Brace Style
 Braces go on the next line only for PHP class and method definitions. In all other cases braces go on the same line as the code before them.
