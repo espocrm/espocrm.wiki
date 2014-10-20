@@ -58,5 +58,5 @@ Espo.define('Views.Fields.Url', 'Views.Fields.Varchar', function (Dep) {
 ### 5. Use Namespaces for php Class Names
 
 ### 6. Follow PSR-1 and PSR-2
-* [PSR-2](http://www.php-fig.org/psr/psr-2/)
-* [PSR-3](http://www.php-fig.org/psr/psr-3/)
+* [PSR-1](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-1-basic-coding-standard.md)
+* [PSR-2](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md)
