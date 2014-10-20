@@ -8,8 +8,7 @@
 
 ### 3. Follow File Naming Conventions
 * UpperCamelCase for files and directories which represent PHP classes and namespaces.
-* hyphen-lower-case for JavaScript files and directories which contain JavaScript.
-* hyphen-lower-case for template files (*.tpl).
+* hyphen-lower-case for JavaScript files, frontend directories and templates.
 * UpperCamelCase or camelCase for metadata JSON files.
 
 ### 4. Brace Style
