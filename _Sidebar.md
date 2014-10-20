@@ -1,5 +1,8 @@
 [Home](https://github.com/espocrm/espocrm/wiki)
 
+### General
+* [Code Style Guidelines](https://github.com/espocrm/espocrm/wiki/Code-Style-Guidelines)
+
 ### Developer Guide
 * [Metadata](https://github.com/espocrm/espocrm/wiki/Metadata)
 * [ORM](https://github.com/espocrm/espocrm/wiki/ORM)
