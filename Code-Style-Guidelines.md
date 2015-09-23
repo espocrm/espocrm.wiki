@@ -31,7 +31,7 @@ class Meeting extends Entity
 ```
 
 ```javascript
-Espo.define('Views.Fields.Url', 'Views.Fields.Varchar', function (Dep) {
+Espo.define('views/fields/url', 'views/fields/varchar', function (Dep) {
 
     return Dep.extend({    
     
