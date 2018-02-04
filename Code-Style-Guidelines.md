@@ -59,3 +59,8 @@ Espo.define('views/fields/url', 'views/fields/varchar', function (Dep) {
 ### 6. Follow PSR-1 and PSR-2
 * [PSR-1](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-1-basic-coding-standard.md)
 * [PSR-2](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md)
+
+### 7. Naming recommendations
+
+* variableNameList - for arrays, collections;
+* variableNames or variableNameMap - for associative arrays, maps, js objects.
