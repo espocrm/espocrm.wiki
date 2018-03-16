@@ -4,7 +4,7 @@
 * camelCase for variables and properties.
 * camelCase for method and functions.
 * UpperCamelCase for classes.
-* UPPER_CASE_UNDERSCORE for contacts.
+* UPPER_CASE_UNDERSCORE for constants.
 
 ### 3. Follow File Naming Conventions
 * UpperCamelCase for files and directories which represent PHP classes and namespaces.
