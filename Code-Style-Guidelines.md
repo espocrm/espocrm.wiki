@@ -20,10 +20,10 @@ class Meeting extends Entity
 {
     protected $name;
 
-    protected function getDateStart($yoMan = null)
+    protected function getDateStart(?string $test = null) : ?string
     {
         if (!$this->has('dateStart')) {
-            return 'wazzup!!!';
+            return null;
         }
         return $this->valueContainer['dateStart'];
     }
@@ -31,7 +31,7 @@ class Meeting extends Entity
 ```
 
 ```javascript
-Espo.define('views/fields/url', 'views/fields/varchar', function (Dep) {
+define('views/fields/url', 'views/fields/varchar', function (Dep) {
 
     return Dep.extend({    
     
