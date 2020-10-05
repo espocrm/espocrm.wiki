@@ -25,6 +25,7 @@ class Meeting extends Entity
         if (!$this->has('dateStart')) {
             return null;
         }
+
         return $this->valueContainer['dateStart'];
     }
 }
@@ -39,16 +40,17 @@ define('views/fields/url', 'views/fields/varchar', function (Dep) {
         
         getUrl: function () {
             var url = this.model.get(this.name);
+
             if (url && url != '') {            
                 if (!(url.indexOf('http://') === 0) && !(url.indexOf('https://') === 0)) {
                     url = 'http://' + url;
                 }
+
                 return url;
             }
+
             return url;
         },                                    
-        
-        ...
     
     });
 });
@@ -56,9 +58,9 @@ define('views/fields/url', 'views/fields/varchar', function (Dep) {
 
 ### 5. Use Namespaces for PHP Class Names
 
-### 6. Follow PSR-1 and PSR-2
-* [PSR-1](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-1-basic-coding-standard.md)
-* [PSR-2](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md)
+### 6. Follow PSR-1 and PSR-12
+* [PSR-1](https://www.php-fig.org/psr/psr-1/)
+* [PSR-12](https://www.php-fig.org/psr/psr-12/)
 
 ### 7. Naming recommendations
 
