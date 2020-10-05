@@ -15,7 +15,6 @@
 Braces go on the next line only for PHP class and method definitions. In all other cases braces go on the same line as the code before them.
 
 ```php
-...
 class Meeting extends Entity
 {
     protected $name;
