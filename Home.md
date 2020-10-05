@@ -1,8 +1,7 @@
 Welcome to the EspoCRM wiki.
 
-* [Code Style Guidelines](https://github.com/espocrm/espocrm/wiki/Code-Style-Guidelines)
-
-* [Documentation repository](https://github.com/espocrm/documentation)
+* [Code style guidelines](https://github.com/espocrm/espocrm/wiki/Code-Style-Guidelines)
+* [Documentation](https://docs.espocrm.com/)
 
 
 
