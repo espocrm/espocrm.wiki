@@ -70,3 +70,20 @@ define('views/fields/url', 'views/fields/varchar', function (Dep) {
 * `variableNames` or `variableNameMap` - for associative arrays, maps, js objects.
 * Interfaces should not contain `Interface` word. Examples: `Processor`, `Processable`.
 * Factories should end with `Factory`. Example: `BeanFactory`. 
+
+### 8. Separate groups of code with empty lines:
+
+Example:
+
+```php
+$object = $builder
+    ->setName($name);
+    ->setType($type)
+    ->build(); // empty line after a group
+
+if ($someCondition) { // empty line before if-block
+    return null;
+} // empty line after if-block
+
+return $object; // empty line before return
+```
