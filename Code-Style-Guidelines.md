@@ -15,17 +15,20 @@
 Braces go on the next line only for PHP class and method definitions. In all other cases braces go on the same line as the code before them.
 
 ```php
-class Meeting extends Entity
+class SomeClass
 {
-    protected $name;
+    private $name;
 
-    protected function getDateStart(?string $test = null) : ?string
+    public function getName(): string
     {
-        if (!$this->has('dateStart')) {
-            return null;
-        }
+        return $this->name;
+    }
 
-        return $this->valueContainer['dateStart'];
+    public function process(
+        string $type,
+        Params $params
+    ): void {
+       
     }
 }
 ```
