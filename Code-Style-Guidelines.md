@@ -65,5 +65,7 @@ define('views/fields/url', 'views/fields/varchar', function (Dep) {
 
 ### 7. Naming recommendations
 
-* variableNameList - for arrays, collections;
-* variableNames or variableNameMap - for associative arrays, maps, js objects.
+* `variableNameList` - for arrays, collections.
+* `variableNames` or `variableNameMap` - for associative arrays, maps, js objects.
+* Interfaces should not contain `Interface` word. Examples: `Processor`, `Processable`.
+* Factories should end with `Factory`. Example: `BeanFactory`. 
