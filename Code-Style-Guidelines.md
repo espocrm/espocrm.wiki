@@ -41,14 +41,13 @@ define('views/fields/url', 'views/fields/varchar', function (Dep) {
         type: 'url',
         
         getUrl: function () {
-            var url = this.model.get(this.name);
+            let url = this.model.get(this.name);
 
-            if (url && url != '') {            
-                if (!(url.indexOf('http://') === 0) && !(url.indexOf('https://') === 0)) {
-                    url = 'http://' + url;
-                }
-
-                return url;
+            if (!url) {
+                return null;
+            }        
+            if (!(url.indexOf('http://') === 0) && !(url.indexOf('https://') === 0)) {
+                url = 'http://' + url;
             }
 
             return url;
