@@ -45,7 +45,8 @@ define('views/fields/url', 'views/fields/varchar', function (Dep) {
 
             if (!url) {
                 return null;
-            }        
+            }
+    
             if (!(url.indexOf('http://') === 0) && !(url.indexOf('https://') === 0)) {
                 url = 'http://' + url;
             }
